@@ -1,0 +1,2 @@
+product:jeans, quantity:23, price:45$ 
+pruduct:coats, quantity:45, price:67$ 
